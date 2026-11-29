@@ -1,10 +1,10 @@
 {
-  "solved": 13,
+  "solved": 14,
   "total": 144,
-  "streak": 13,
+  "streak": 14,
   "easy": 5,
   "medium": 8,
-  "hard": 0,
-  "last_solved": "Container With Most Water",
+  "hard": 1,
+  "last_solved": "Trapping Rain Water",
   "daily": 2
 }
