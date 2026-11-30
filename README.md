@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (14/144)
+## Solved (15/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 15 | [Best Time to Buy and Sell Stock](015-best-time-to-buy-and-sell-stock/) | Easy | Sliding Window | 2026-11-30 |
 | 14 | [Trapping Rain Water](014-trapping-rain-water/) | Hard | Two Pointers | 2026-11-29 |
 | 13 | [Container With Most Water](013-container-with-most-water/) | Medium | Two Pointers | 2026-11-28 |
 | 12 | [3Sum](012-3sum/) | Medium | Two Pointers | 2026-11-27 |
