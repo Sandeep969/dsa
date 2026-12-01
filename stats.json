@@ -1,10 +1,10 @@
 {
-  "solved": 15,
+  "solved": 16,
   "total": 144,
-  "streak": 15,
+  "streak": 16,
   "easy": 6,
-  "medium": 8,
+  "medium": 9,
   "hard": 1,
-  "last_solved": "Best Time to Buy and Sell Stock",
-  "daily": 4
+  "last_solved": "Longest Substring Without Repeating Characters",
+  "daily": 5
 }

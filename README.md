@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (15/144)
+## Solved (16/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 16 | [Longest Substring Without Repeating Characters](016-longest-substring-without-repeating-characters/) | Medium | Sliding Window | 2026-12-01 |
 | 15 | [Best Time to Buy and Sell Stock](015-best-time-to-buy-and-sell-stock/) | Easy | Sliding Window | 2026-11-30 |
 | 14 | [Trapping Rain Water](014-trapping-rain-water/) | Hard | Two Pointers | 2026-11-29 |
 | 13 | [Container With Most Water](013-container-with-most-water/) | Medium | Two Pointers | 2026-11-28 |
@@ -37,10 +38,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (4)
+## LeetCode daily (5)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-01 | [1201. Ugly Number III](daily/2026-12-01-ugly-number-iii/) | Medium |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](daily/2026-11-30-apply-discount-every-n-orders/) | Medium |
 | 2026-11-29 | [2076. Process Restricted Friend Requests](daily/2026-11-29-process-restricted-friend-requests/) | Hard |
 | 2026-11-28 | [3947. Maximum Number of Items From Sale II](daily/2026-11-28-maximum-number-of-items-from-sale-ii/) | Medium |
