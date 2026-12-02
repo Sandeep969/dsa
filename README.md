@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (16/144)
+## Solved (17/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 17 | [Longest Repeating Character Replacement](017-longest-repeating-character-replacement/) | Medium | Sliding Window | 2026-12-02 |
 | 16 | [Longest Substring Without Repeating Characters](016-longest-substring-without-repeating-characters/) | Medium | Sliding Window | 2026-12-01 |
 | 15 | [Best Time to Buy and Sell Stock](015-best-time-to-buy-and-sell-stock/) | Easy | Sliding Window | 2026-11-30 |
 | 14 | [Trapping Rain Water](014-trapping-rain-water/) | Hard | Two Pointers | 2026-11-29 |
