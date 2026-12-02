@@ -39,10 +39,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (5)
+## LeetCode daily (6)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-02 | [1202. Smallest String With Swaps](daily/2026-12-02-smallest-string-with-swaps/) | Medium |
 | 2026-12-01 | [1201. Ugly Number III](daily/2026-12-01-ugly-number-iii/) | Medium |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](daily/2026-11-30-apply-discount-every-n-orders/) | Medium |
 | 2026-11-29 | [2076. Process Restricted Friend Requests](daily/2026-11-29-process-restricted-friend-requests/) | Hard |
