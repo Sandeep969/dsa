@@ -1,10 +1,10 @@
 {
-  "solved": 17,
+  "solved": 18,
   "total": 144,
-  "streak": 17,
+  "streak": 18,
   "easy": 6,
-  "medium": 10,
+  "medium": 11,
   "hard": 1,
-  "last_solved": "Longest Repeating Character Replacement",
+  "last_solved": "Permutation in String",
   "daily": 6
 }
