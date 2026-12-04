@@ -41,10 +41,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (7)
+## LeetCode daily (8)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-04 | [3884. First Matching Character From Both Ends](daily/2026-12-04-first-matching-character-from-both-ends/) | Easy |
 | 2026-12-03 | [1203. Sort Items by Groups Respecting Dependencies](daily/2026-12-03-sort-items-by-groups-respecting-dependencies/) | Hard |
 | 2026-12-02 | [1202. Smallest String With Swaps](daily/2026-12-02-smallest-string-with-swaps/) | Medium |
 | 2026-12-01 | [1201. Ugly Number III](daily/2026-12-01-ugly-number-iii/) | Medium |
