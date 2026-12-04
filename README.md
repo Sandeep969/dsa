@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (18/144)
+## Solved (19/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 19 | [Minimum Window Substring](019-minimum-window-substring/) | Hard | Sliding Window | 2026-12-04 |
 | 18 | [Permutation in String](018-permutation-in-string/) | Medium | Sliding Window | 2026-12-03 |
 | 17 | [Longest Repeating Character Replacement](017-longest-repeating-character-replacement/) | Medium | Sliding Window | 2026-12-02 |
 | 16 | [Longest Substring Without Repeating Characters](016-longest-substring-without-repeating-characters/) | Medium | Sliding Window | 2026-12-01 |

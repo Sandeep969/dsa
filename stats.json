@@ -1,10 +1,10 @@
 {
-  "solved": 18,
+  "solved": 19,
   "total": 144,
-  "streak": 18,
+  "streak": 19,
   "easy": 6,
   "medium": 11,
-  "hard": 1,
-  "last_solved": "Permutation in String",
+  "hard": 2,
+  "last_solved": "Minimum Window Substring",
   "daily": 7
 }
