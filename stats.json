@@ -1,10 +1,10 @@
 {
-  "solved": 19,
+  "solved": 20,
   "total": 144,
-  "streak": 19,
+  "streak": 20,
   "easy": 6,
   "medium": 11,
-  "hard": 2,
-  "last_solved": "Minimum Window Substring",
+  "hard": 3,
+  "last_solved": "Sliding Window Maximum",
   "daily": 8
 }
