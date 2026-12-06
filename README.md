@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (20/144)
+## Solved (21/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 21 | [Valid Parentheses](021-valid-parentheses/) | Easy | Stack | 2026-12-06 |
 | 20 | [Sliding Window Maximum](020-sliding-window-maximum/) | Hard | Sliding Window | 2026-12-05 |
 | 19 | [Minimum Window Substring](019-minimum-window-substring/) | Hard | Sliding Window | 2026-12-04 |
 | 18 | [Permutation in String](018-permutation-in-string/) | Medium | Sliding Window | 2026-12-03 |
@@ -42,10 +43,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (9)
+## LeetCode daily (10)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-06 | [2097. Valid Arrangement of Pairs](daily/2026-12-06-valid-arrangement-of-pairs/) | Hard |
 | 2026-12-05 | [3561. Resulting String After Adjacent Removals](daily/2026-12-05-resulting-string-after-adjacent-removals/) | Medium |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](daily/2026-12-04-first-matching-character-from-both-ends/) | Easy |
 | 2026-12-03 | [1203. Sort Items by Groups Respecting Dependencies](daily/2026-12-03-sort-items-by-groups-respecting-dependencies/) | Hard |
