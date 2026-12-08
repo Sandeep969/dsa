@@ -1,10 +1,10 @@
 {
-  "solved": 21,
+  "solved": 22,
   "total": 144,
-  "streak": 21,
+  "streak": 1,
   "easy": 7,
-  "medium": 11,
+  "medium": 12,
   "hard": 3,
-  "last_solved": "Valid Parentheses",
+  "last_solved": "Min Stack",
   "daily": 10
 }

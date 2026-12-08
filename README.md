@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (21/144)
+## Solved (22/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 22 | [Min Stack](022-min-stack/) | Medium | Stack | 2026-12-08 |
 | 21 | [Valid Parentheses](021-valid-parentheses/) | Easy | Stack | 2026-12-06 |
 | 20 | [Sliding Window Maximum](020-sliding-window-maximum/) | Hard | Sliding Window | 2026-12-05 |
 | 19 | [Minimum Window Substring](019-minimum-window-substring/) | Hard | Sliding Window | 2026-12-04 |
