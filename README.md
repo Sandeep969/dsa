@@ -45,10 +45,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (11)
+## LeetCode daily (12)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-09 | [2301. Match Substring After Replacement](daily/2026-12-09-match-substring-after-replacement/) | Hard |
 | 2026-12-08 | [2256. Minimum Average Difference](daily/2026-12-08-minimum-average-difference/) | Medium |
 | 2026-12-06 | [2097. Valid Arrangement of Pairs](daily/2026-12-06-valid-arrangement-of-pairs/) | Hard |
 | 2026-12-05 | [3561. Resulting String After Adjacent Removals](daily/2026-12-05-resulting-string-after-adjacent-removals/) | Medium |
