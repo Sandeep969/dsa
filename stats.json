@@ -1,10 +1,10 @@
 {
-  "solved": 22,
+  "solved": 23,
   "total": 144,
-  "streak": 1,
+  "streak": 2,
   "easy": 7,
-  "medium": 12,
+  "medium": 13,
   "hard": 3,
-  "last_solved": "Min Stack",
+  "last_solved": "Evaluate Reverse Polish Notation",
   "daily": 11
 }
