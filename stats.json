@@ -1,10 +1,10 @@
 {
-  "solved": 23,
+  "solved": 24,
   "total": 144,
-  "streak": 2,
+  "streak": 3,
   "easy": 7,
-  "medium": 13,
+  "medium": 14,
   "hard": 3,
-  "last_solved": "Evaluate Reverse Polish Notation",
+  "last_solved": "Generate Parentheses",
   "daily": 12
 }

@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (23/144)
+## Solved (24/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 24 | [Generate Parentheses](024-generate-parentheses/) | Medium | Stack | 2026-12-10 |
 | 23 | [Evaluate Reverse Polish Notation](023-evaluate-reverse-polish-notation/) | Medium | Stack | 2026-12-09 |
 | 22 | [Min Stack](022-min-stack/) | Medium | Stack | 2026-12-08 |
 | 21 | [Valid Parentheses](021-valid-parentheses/) | Easy | Stack | 2026-12-06 |
