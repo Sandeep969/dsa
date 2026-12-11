@@ -1,10 +1,10 @@
 {
-  "solved": 24,
+  "solved": 25,
   "total": 144,
-  "streak": 3,
+  "streak": 4,
   "easy": 7,
-  "medium": 14,
+  "medium": 15,
   "hard": 3,
-  "last_solved": "Generate Parentheses",
-  "daily": 13
+  "last_solved": "Daily Temperatures",
+  "daily": 14
 }

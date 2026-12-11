@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (24/144)
+## Solved (25/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 25 | [Daily Temperatures](025-daily-temperatures/) | Medium | Stack | 2026-12-11 |
 | 24 | [Generate Parentheses](024-generate-parentheses/) | Medium | Stack | 2026-12-10 |
 | 23 | [Evaluate Reverse Polish Notation](023-evaluate-reverse-polish-notation/) | Medium | Stack | 2026-12-09 |
 | 22 | [Min Stack](022-min-stack/) | Medium | Stack | 2026-12-08 |
@@ -46,10 +47,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (13)
+## LeetCode daily (14)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-11 | [3983. Subsequence After One Replacement](daily/2026-12-11-subsequence-after-one-replacement/) | Medium |
 | 2026-12-10 | [2295. Replace Elements in an Array](daily/2026-12-10-replace-elements-in-an-array/) | Medium |
 | 2026-12-09 | [2301. Match Substring After Replacement](daily/2026-12-09-match-substring-after-replacement/) | Hard |
 | 2026-12-08 | [2256. Minimum Average Difference](daily/2026-12-08-minimum-average-difference/) | Medium |
