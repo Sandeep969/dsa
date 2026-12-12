@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (25/144)
+## Solved (26/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 26 | [Car Fleet](026-car-fleet/) | Medium | Stack | 2026-12-12 |
 | 25 | [Daily Temperatures](025-daily-temperatures/) | Medium | Stack | 2026-12-11 |
 | 24 | [Generate Parentheses](024-generate-parentheses/) | Medium | Stack | 2026-12-10 |
 | 23 | [Evaluate Reverse Polish Notation](023-evaluate-reverse-polish-notation/) | Medium | Stack | 2026-12-09 |
