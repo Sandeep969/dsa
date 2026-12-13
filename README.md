@@ -49,10 +49,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (15)
+## LeetCode daily (16)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-13 | [1844. Replace All Digits with Characters](daily/2026-12-13-replace-all-digits-with-characters/) | Easy |
 | 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](daily/2026-12-12-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | 2026-12-11 | [3983. Subsequence After One Replacement](daily/2026-12-11-subsequence-after-one-replacement/) | Medium |
 | 2026-12-10 | [2295. Replace Elements in an Array](daily/2026-12-10-replace-elements-in-an-array/) | Medium |
