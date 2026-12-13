@@ -1,10 +1,10 @@
 {
-  "solved": 26,
+  "solved": 27,
   "total": 144,
-  "streak": 5,
+  "streak": 6,
   "easy": 7,
   "medium": 16,
-  "hard": 3,
-  "last_solved": "Car Fleet",
+  "hard": 4,
+  "last_solved": "Largest Rectangle in Histogram",
   "daily": 15
 }
