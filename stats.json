@@ -1,10 +1,10 @@
 {
-  "solved": 27,
+  "solved": 28,
   "total": 144,
-  "streak": 6,
-  "easy": 7,
+  "streak": 7,
+  "easy": 8,
   "medium": 16,
   "hard": 4,
-  "last_solved": "Largest Rectangle in Histogram",
+  "last_solved": "Binary Search",
   "daily": 16
 }

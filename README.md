@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (27/144)
+## Solved (28/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 28 | [Binary Search](028-binary-search/) | Easy | Binary Search | 2026-12-14 |
 | 27 | [Largest Rectangle in Histogram](027-largest-rectangle-in-histogram/) | Hard | Stack | 2026-12-13 |
 | 26 | [Car Fleet](026-car-fleet/) | Medium | Stack | 2026-12-12 |
 | 25 | [Daily Temperatures](025-daily-temperatures/) | Medium | Stack | 2026-12-11 |
