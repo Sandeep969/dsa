@@ -51,10 +51,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (17)
+## LeetCode daily (18)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-15 | [1992. Find All Groups of Farmland](daily/2026-12-15-find-all-groups-of-farmland/) | Medium |
 | 2026-12-14 | [2088. Count Fertile Pyramids in a Land](daily/2026-12-14-count-fertile-pyramids-in-a-land/) | Hard |
 | 2026-12-13 | [1844. Replace All Digits with Characters](daily/2026-12-13-replace-all-digits-with-characters/) | Easy |
 | 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](daily/2026-12-12-maximum-product-of-three-elements-after-one-replacement/) | Medium |
