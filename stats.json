@@ -1,10 +1,10 @@
 {
-  "solved": 28,
+  "solved": 29,
   "total": 144,
-  "streak": 7,
+  "streak": 8,
   "easy": 8,
-  "medium": 16,
+  "medium": 17,
   "hard": 4,
-  "last_solved": "Binary Search",
+  "last_solved": "Search a 2D Matrix",
   "daily": 17
 }
