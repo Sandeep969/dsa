@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (29/144)
+## Solved (30/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 30 | [Koko Eating Bananas](030-koko-eating-bananas/) | Medium | Binary Search | 2026-12-16 |
 | 29 | [Search a 2D Matrix](029-search-a-2d-matrix/) | Medium | Binary Search | 2026-12-15 |
 | 28 | [Binary Search](028-binary-search/) | Easy | Binary Search | 2026-12-14 |
 | 27 | [Largest Rectangle in Histogram](027-largest-rectangle-in-histogram/) | Hard | Stack | 2026-12-13 |
