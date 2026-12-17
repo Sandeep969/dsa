@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (30/144)
+## Solved (31/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 31 | [Find Minimum in Rotated Sorted Array](031-find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | 2026-12-17 |
 | 30 | [Koko Eating Bananas](030-koko-eating-bananas/) | Medium | Binary Search | 2026-12-16 |
 | 29 | [Search a 2D Matrix](029-search-a-2d-matrix/) | Medium | Binary Search | 2026-12-15 |
 | 28 | [Binary Search](028-binary-search/) | Easy | Binary Search | 2026-12-14 |
