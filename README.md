@@ -54,10 +54,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (20)
+## LeetCode daily (21)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-18 | [3500. Minimum Cost to Divide Array Into Subarrays](daily/2026-12-18-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | 2026-12-17 | [3872. Longest Arithmetic Sequence After Changing At Most One Element](daily/2026-12-17-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](daily/2026-12-16-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | 2026-12-15 | [1992. Find All Groups of Farmland](daily/2026-12-15-find-all-groups-of-farmland/) | Medium |
