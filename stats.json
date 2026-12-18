@@ -1,10 +1,10 @@
 {
-  "solved": 31,
+  "solved": 32,
   "total": 144,
-  "streak": 10,
+  "streak": 11,
   "easy": 8,
-  "medium": 19,
+  "medium": 20,
   "hard": 4,
-  "last_solved": "Find Minimum in Rotated Sorted Array",
+  "last_solved": "Search in Rotated Sorted Array",
   "daily": 20
 }
