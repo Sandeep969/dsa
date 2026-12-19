@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (32/144)
+## Solved (33/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 33 | [Time Based Key-Value Store](033-time-based-key-value-store/) | Medium | Binary Search | 2026-12-19 |
 | 32 | [Search in Rotated Sorted Array](032-search-in-rotated-sorted-array/) | Medium | Binary Search | 2026-12-18 |
 | 31 | [Find Minimum in Rotated Sorted Array](031-find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | 2026-12-17 |
 | 30 | [Koko Eating Bananas](030-koko-eating-bananas/) | Medium | Binary Search | 2026-12-16 |
