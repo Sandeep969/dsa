@@ -57,10 +57,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (23)
+## LeetCode daily (24)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-21 | [2060. Check if an Original String Exists Given Two Encoded Strings](daily/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | 2026-12-20 | [2104. Sum of Subarray Ranges](daily/2026-12-20-sum-of-subarray-ranges/) | Medium |
 | 2026-12-19 | [1961. Check If String Is a Prefix of Array](daily/2026-12-19-check-if-string-is-a-prefix-of-array/) | Easy |
 | 2026-12-18 | [3500. Minimum Cost to Divide Array Into Subarrays](daily/2026-12-18-minimum-cost-to-divide-array-into-subarrays/) | Hard |
