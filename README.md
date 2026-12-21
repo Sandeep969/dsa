@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (34/144)
+## Solved (35/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 35 | [Reverse Linked List](035-reverse-linked-list/) | Easy | Linked List | 2026-12-21 |
 | 34 | [Median of Two Sorted Arrays](034-median-of-two-sorted-arrays/) | Hard | Binary Search | 2026-12-20 |
 | 33 | [Time Based Key-Value Store](033-time-based-key-value-store/) | Medium | Binary Search | 2026-12-19 |
 | 32 | [Search in Rotated Sorted Array](032-search-in-rotated-sorted-array/) | Medium | Binary Search | 2026-12-18 |

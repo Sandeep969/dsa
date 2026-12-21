@@ -1,10 +1,10 @@
 {
-  "solved": 34,
+  "solved": 35,
   "total": 144,
-  "streak": 13,
-  "easy": 8,
+  "streak": 14,
+  "easy": 9,
   "medium": 21,
   "hard": 5,
-  "last_solved": "Median of Two Sorted Arrays",
+  "last_solved": "Reverse Linked List",
   "daily": 23
 }
