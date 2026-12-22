@@ -1,10 +1,10 @@
 {
-  "solved": 35,
+  "solved": 36,
   "total": 144,
-  "streak": 14,
-  "easy": 9,
+  "streak": 15,
+  "easy": 10,
   "medium": 21,
   "hard": 5,
-  "last_solved": "Reverse Linked List",
+  "last_solved": "Merge Two Sorted Lists",
   "daily": 24
 }
