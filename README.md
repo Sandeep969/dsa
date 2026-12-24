@@ -60,10 +60,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (26)
+## LeetCode daily (27)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-24 | [319. Bulb Switcher](daily/2026-12-24-bulb-switcher/) | Medium |
 | 2026-12-23 | [2262. Total Appeal of A String](daily/2026-12-23-total-appeal-of-a-string/) | Hard |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](daily/2026-12-22-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | 2026-12-21 | [2060. Check if an Original String Exists Given Two Encoded Strings](daily/2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
