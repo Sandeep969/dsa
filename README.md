@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (37/144)
+## Solved (38/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 38 | [Reorder List](038-reorder-list/) | Medium | Linked List | 2026-12-24 |
 | 37 | [Linked List Cycle](037-linked-list-cycle/) | Easy | Linked List | 2026-12-23 |
 | 36 | [Merge Two Sorted Lists](036-merge-two-sorted-lists/) | Easy | Linked List | 2026-12-22 |
 | 35 | [Reverse Linked List](035-reverse-linked-list/) | Easy | Linked List | 2026-12-21 |
