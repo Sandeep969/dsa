@@ -1,10 +1,10 @@
 {
-  "solved": 40,
+  "solved": 41,
   "total": 144,
-  "streak": 2,
+  "streak": 3,
   "easy": 11,
-  "medium": 24,
+  "medium": 25,
   "hard": 5,
-  "last_solved": "Copy List with Random Pointer",
+  "last_solved": "Add Two Numbers",
   "daily": 29
 }
