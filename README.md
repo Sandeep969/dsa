@@ -63,10 +63,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (29)
+## LeetCode daily (30)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](daily/2026-12-28-minimum-lights-to-illuminate-a-road/) | Medium |
 | 2026-12-27 | [3894. Traffic Signal Color](daily/2026-12-27-traffic-signal-color/) | Easy |
 | 2026-12-26 | [3842. Toggle Light Bulbs](daily/2026-12-26-toggle-light-bulbs/) | Easy |
 | 2026-12-24 | [319. Bulb Switcher](daily/2026-12-24-bulb-switcher/) | Medium |
