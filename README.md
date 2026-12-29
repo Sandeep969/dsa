@@ -64,10 +64,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (30)
+## LeetCode daily (31)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](daily/2026-12-29-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](daily/2026-12-28-minimum-lights-to-illuminate-a-road/) | Medium |
 | 2026-12-27 | [3894. Traffic Signal Color](daily/2026-12-27-traffic-signal-color/) | Easy |
 | 2026-12-26 | [3842. Toggle Light Bulbs](daily/2026-12-26-toggle-light-bulbs/) | Easy |
