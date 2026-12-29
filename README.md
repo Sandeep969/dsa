@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (41/144)
+## Solved (42/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 42 | [Find the Duplicate Number](042-find-the-duplicate-number/) | Medium | Linked List | 2026-12-29 |
 | 41 | [Add Two Numbers](041-add-two-numbers/) | Medium | Linked List | 2026-12-28 |
 | 40 | [Copy List with Random Pointer](040-copy-list-with-random-pointer/) | Medium | Linked List | 2026-12-27 |
 | 39 | [Remove Nth Node From End of List](039-remove-nth-node-from-end-of-list/) | Medium | Linked List | 2026-12-26 |
