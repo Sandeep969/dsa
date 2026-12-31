@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (43/144)
+## Solved (44/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 44 | [Merge k Sorted Lists](044-merge-k-sorted-lists/) | Hard | Linked List | 2026-12-31 |
 | 43 | [LRU Cache](043-lru-cache/) | Medium | Linked List | 2026-12-30 |
 | 42 | [Find the Duplicate Number](042-find-the-duplicate-number/) | Medium | Linked List | 2026-12-29 |
 | 41 | [Add Two Numbers](041-add-two-numbers/) | Medium | Linked List | 2026-12-28 |

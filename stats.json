@@ -1,10 +1,10 @@
 {
-  "solved": 43,
+  "solved": 44,
   "total": 144,
-  "streak": 5,
+  "streak": 6,
   "easy": 11,
   "medium": 27,
-  "hard": 5,
-  "last_solved": "LRU Cache",
+  "hard": 6,
+  "last_solved": "Merge k Sorted Lists",
   "daily": 32
 }
