@@ -1,10 +1,10 @@
 {
-  "solved": 44,
+  "solved": 45,
   "total": 144,
-  "streak": 6,
+  "streak": 7,
   "easy": 11,
   "medium": 27,
-  "hard": 6,
-  "last_solved": "Merge k Sorted Lists",
+  "hard": 7,
+  "last_solved": "Reverse Nodes in k-Group",
   "daily": 33
 }
