@@ -67,10 +67,11 @@ python3 scripts/dsa.py progress  # update the table below
 | 2 | [Contains Duplicate](002-contains-duplicate/) | Easy | Arrays & Hashing | 2026-11-17 |
 | 1 | [Two Sum](001-two-sum/) | Easy | Arrays & Hashing | 2026-11-16 |
 
-## LeetCode daily (33)
+## LeetCode daily (34)
 
 | Date | Problem | Difficulty |
 |---|---|---|
+| 2027-01-01 | [278. First Bad Version](daily/2027-01-01-first-bad-version/) | Easy |
 | 2026-12-31 | [1791. Find Center of Star Graph](daily/2026-12-31-find-center-of-star-graph/) | Easy |
 | 2026-12-30 | [2053. Kth Distinct String in an Array](daily/2026-12-30-kth-distinct-string-in-an-array/) | Easy |
 | 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](daily/2026-12-29-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
