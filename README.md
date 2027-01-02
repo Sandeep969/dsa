@@ -17,10 +17,11 @@ python3 scripts/dsa.py test      # run all solutions
 python3 scripts/dsa.py progress  # update the table below
 ```
 
-## Solved (45/144)
+## Solved (46/144)
 
 | # | Problem | Difficulty | Topic | Date |
 |---|---|---|---|---|
+| 46 | [Invert Binary Tree](046-invert-binary-tree/) | Easy | Trees | 2027-01-02 |
 | 45 | [Reverse Nodes in k-Group](045-reverse-nodes-in-k-group/) | Hard | Linked List | 2027-01-01 |
 | 44 | [Merge k Sorted Lists](044-merge-k-sorted-lists/) | Hard | Linked List | 2026-12-31 |
 | 43 | [LRU Cache](043-lru-cache/) | Medium | Linked List | 2026-12-30 |
